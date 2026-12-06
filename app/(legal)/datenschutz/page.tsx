@@ -16,8 +16,13 @@ export default function DatenschutzPage() {
       </p>
       <h2 className="font-display text-xl text-ink">Verantwortlich</h2>
       <p className="text-warm-600">
-        HILDE Health GmbH, Musterstraße 1, 10115 Berlin,
-        kontakt@hilde-health.de
+        HILDE health GbR
+        <br />
+        Scherrichmühlweg 10
+        <br />
+        88239 Wangen im Allgäu
+        <br />
+        E-Mail: <a href="mailto:info@hilde-health.com">info@hilde-health.com</a>
       </p>
       <h2 className="font-display text-xl text-ink">Kontaktaufnahme</h2>
       <p className="text-warm-600">
