@@ -12,13 +12,13 @@
 export const site = {
   name: "HILDE",
   claimShort: "Smartes Hydrations-Monitoring für die Pflege",
-  email: "kontakt@hilde-health.de", // [PLATZHALTER]
-  phone: "+49 (0)30 123 456 78", // [PLATZHALTER]
-  phoneHref: "tel:+493012345678", // [PLATZHALTER]
-  linkedin: "https://www.linkedin.com/company/hilde-health", // [PLATZHALTER]
+  email: "info@hilde-health.com",
+  phone: "",
+  phoneHref: "mailto:info@hilde-health.com",
+  linkedin: "https://www.linkedin.com/company/hilde-health",
   address: {
-    line1: "Musterstraße 1", // [PLATZHALTER]
-    line2: "10115 Berlin", // [PLATZHALTER]
+    line1: "Scherrichmühlweg 10",
+    line2: "88239 Wangen im Allgäu",
   },
 };
 
@@ -235,5 +235,5 @@ export const footer = {
     disclaimer:
       "Mit der Anmeldung stimmen Sie dem Erhalt des Newsletters zu. Abmeldung jederzeit möglich.",
   },
-  legalLine: `© ${new Date().getFullYear()} HILDE Health GmbH. Alle Rechte vorbehalten.`,
+  legalLine: `© ${new Date().getFullYear()} HILDE health GbR. Alle Rechte vorbehalten.`,
 };
