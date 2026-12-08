@@ -81,13 +81,15 @@ export function Contact() {
                 <Mail className="h-4 w-4" aria-hidden />
                 {site.email}
               </a>
-              <a
-                href={site.phoneHref}
-                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm transition-colors hover:bg-white/10"
-              >
-                <Phone className="h-4 w-4" aria-hidden />
-                {site.phone}
-              </a>
+              {site.phone ? (
+                <a
+                  href={site.phoneHref}
+                  className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm transition-colors hover:bg-white/10"
+                >
+                  <Phone className="h-4 w-4" aria-hidden />
+                  {site.phone}
+                </a>
+              ) : null}
               <a
                 href={site.linkedin}
                 className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm transition-colors hover:bg-white/10"
